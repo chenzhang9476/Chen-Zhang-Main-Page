@@ -45,6 +45,12 @@ nav_order: 4
   {% endfor %}
 </div>
 {% endif %}
+---
+
+## Repositories
+
+- [dual_translation](https://github.com/chenzhang9476/dual_translation) — Dual-frequency diffusion for medical image translation on SynthRAD data.
+- [SSAT-swin](https://github.com/chenzhang9476/SSAT-swin) — SSAT-Swin: deep learning-based spinal ultrasound feature segmentation for scoliosis using a self-supervised Swin Transformer.
 
 ---
 
