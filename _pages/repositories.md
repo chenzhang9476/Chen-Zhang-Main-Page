@@ -45,3 +45,9 @@ nav_order: 4
   {% endfor %}
 </div>
 {% endif %}
+
+---
+
+## Google Scholar
+
+My publications and citation record are on my [Google Scholar profile](https://scholar.google.com/citations?user=VueokFcAAAAJ&hl=en).
