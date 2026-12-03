@@ -32,6 +32,6 @@ I am a Research Fellow (postdoctoral researcher) at [Tokyo University of Agricul
 
 My research interests are in AI for healthcare, medical image analysis, computer vision, and pattern recognition, with a focus on deep learning for ultrasound imaging and generative models for medical image synthesis.
 
-I also serve as a reviewer for MICCAI and other international conferences and journals in medical image analysis.
+I also serve as a reviewer for MICCAI, IJCAI, Pattern Recognition, IEEE Sensors Journal, and other international conferences and journals in medical image analysis and computer vision.
 
 Before joining TUAT as a Research Fellow in November 2026, I was a Visiting Scholar in the Shimizu Laboratory (October 2025 – February 2026).
