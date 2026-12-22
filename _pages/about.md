@@ -13,6 +13,7 @@ profile:
     <p>Building 5, Room 302, Koganei Campus</p>
     <p>Tokyo University of Agriculture and Technology</p>
     <p>Koganei, Tokyo, Japan</p>
+    <p>Email: <a href="mailto:chen-zhang@go.tuat.ac.jp">chen-zhang@go.tuat.ac.jp</a></p>
 
 selected_papers: true # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
