@@ -30,7 +30,7 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I am a Research Fellow (postdoctoral researcher) at [Tokyo University of Agriculture and Technology (TUAT)](https://www.tuat.ac.jp/en/), working with Prof. Akinobu Shimizu. I received my PhD from the University of Technology Sydney (UTS), Australia, where I was supervised by Prof. Sai Ho Ling. My thesis, *An AI-driven approach for automated ultrasound-based scoliosis assessment*, developed deep learning methods for radiation-free scoliosis assessment from 3D ultrasound.
+I am a Research Fellow (postdoctoral researcher) at [Tokyo University of Agriculture and Technology (TUAT)](https://www.tuat.ac.jp/en/), working with Prof. Akinobu Shimizu. I received my PhD from the University of Technology Sydney (UTS), Australia, where I was supervised by Prof. Sai Ho Ling. My thesis, *[An End-To-End Deep Learning Framework for Automated Scoliosis Assessment in Ultrasound Imaging](http://hdl.handle.net/10453/198114)*, developed deep learning methods for radiation-free scoliosis assessment from 3D ultrasound.
 
 My research interests are in AI for healthcare, medical image analysis, computer vision, and pattern recognition, with a focus on deep learning for ultrasound imaging and generative models for medical image synthesis.
 

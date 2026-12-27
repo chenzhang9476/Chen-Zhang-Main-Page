@@ -20,7 +20,7 @@ cv:
         start_date: 2023
         end_date: 2026
         highlights:
-          - "Thesis: An AI-driven approach for automated ultrasound-based scoliosis assessment"
+          - "Thesis: An End-To-End Deep Learning Framework for Automated Scoliosis Assessment in Ultrasound Imaging"
           - "Supervisor: Prof. Sai Ho Ling"
 
     Experience:
